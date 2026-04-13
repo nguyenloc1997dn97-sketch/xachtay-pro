@@ -1,0 +1,18 @@
+{
+  "name": "xachtay-pro",
+  "version": "1.0.0",
+  "description": "Xach Tay Pro - Quan ly ban hang xach tay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
